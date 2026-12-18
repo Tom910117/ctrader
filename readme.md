@@ -93,7 +93,7 @@ import (
 	"os"
 	"time"
 
-	"[github.com/diegobernardes/ctrader](https://github.com/diegobernardes/ctrader)"
+	"github.com/diegobernardes/ctrader"
 	"google.golang.org/protobuf/proto"
 )
 
